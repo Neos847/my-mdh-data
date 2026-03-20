@@ -1,0 +1,16 @@
+{
+  "Customer" : [
+    {
+      "customerid" : "1",
+      "firstname" : "John",
+      "lastname" : "Doe",
+      "email" : "john.doe@example.com",
+      "phone" : "123-456-7890",
+      "address" : "123 Main St",
+      "city" : "Anytown",
+      "state" : "NY",
+      "zipcode" : "12345",
+      "country" : "USA"
+    }
+  ]
+}
